@@ -11,7 +11,7 @@
     "docker-compose@latest",
     "unzip@latest",
     "hub@latest",
-    "sbt@latest",
+    "sbt@1.12.13",
     "httpie@latest",
     "scalafmt@latest"
   ],
